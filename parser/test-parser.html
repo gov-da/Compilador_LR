@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Test Parser</title>
+</head>
+
+<body>
+  <h2>Prueba del Parser</h2>
+
+  <textarea id="input" placeholder="Escribe tu código aquí" style="width:300px;padding:5px;"></textarea>
+  <button onclick="runTest()">Probar</button>
+
+  <pre id="output"></pre>
+
+  <script type="module">
+    import { Parser } from "./parser.js";
+
+    function runTest() {
+      const code = document.getElementById("input").value;
+      const output = document.getElementById("output");
+
+      output.textContent = "Probando...\n\n";
+
+      try {
+        const parser = new Parser(code);
+        parser.parse();
+        output.textContent += "Cadena aceptada.\n";
+      } catch (error) {
+        output.textContent += "Error:\n" + error.message;
+      }
+    }
+    window.runTest = runTest;
+  </script>
+</body>
+
+</html>

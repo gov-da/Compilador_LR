@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>test-lexer</title>
+</head>
+
+<body>
+  <script type="module" src="token-type.js"></script>
+  <script type="module" src="token-definitions.js"></script>
+  <script type="module" src="token.js"></script>
+  <script type="module" src="lexer.js"></script>
+  <script type="module">
+    import { Lexer } from './lexer.js';
+    const input = "float x = 5 + 3;";
+    const lexer = new Lexer(input);
+    console.log(lexer.getNextToken());
+    console.log(lexer.getNextToken());
+    console.log(lexer.getNextToken());
+    console.log(lexer.getNextToken());
+    console.log(lexer.getNextToken());
+    console.log(lexer.getNextToken());
+    console.log(lexer.getNextToken());
+    console.log(lexer.getNextToken());
+  </script>
+
+</body>
+
+</html>

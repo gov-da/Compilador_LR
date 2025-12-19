@@ -1,0 +1,23 @@
+export const PRODUCTION_TYPE = {
+  P0: 'P\'',
+  P1: 'P',
+  P2: 'P',
+  P3: 'Tipo',
+  P4: 'Tipo',
+  P5: 'Tipo',
+  P6: 'V',
+  P7: 'V',
+  P8: 'A',
+  P9: 'S',
+  P10: 'S',
+  P11: 'S',
+  P12: 'E',
+  P13: 'E',
+  P14: 'E',
+  P15: 'T',
+  P16: 'T',
+  P17: 'T',
+  P18: 'F',
+  P19: 'F',
+  P20: 'F'
+}
